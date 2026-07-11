@@ -1,0 +1,6 @@
+{
+  "name": "AI Investigation Intelligence Platform",
+  "description": "Enterprise tactical operations and investigative link analysis platform for Karnataka State Police, featuring interactive relationship graphs, district crime heatmaps, and multilingual AI Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
