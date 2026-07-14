@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "54816000000016001",
+      "name": "ksp-intellicrime-ai",
+      "domain": {
+        "id": "50043795669",
+        "name": "ksp-intellicrime-ai-60077224966.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60077224966",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
